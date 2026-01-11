@@ -41,7 +41,7 @@ Version Control	Git, GitHub
 bash
 Copy
 Edit
-git clone https://github.com/sunnybhandari02/Taskify.git
+git clone https://github.com/kanishtharao/TaskFlow.git
 cd Taskify
 2️⃣ Backend Setup (Spring Boot)
 bash

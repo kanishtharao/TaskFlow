@@ -19,7 +19,7 @@ const Index = () => {
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2">
             <CheckCircle2 className="h-8 w-8 text-primary" />
-            <span className="text-2xl font-bold text-primary">Taskify</span>
+            <span className="text-2xl font-bold text-primary">Taskflow</span>
           </div>
           <div className="space-x-4">
             <Button variant="ghost" asChild>
@@ -36,7 +36,7 @@ const Index = () => {
       <main className="container mx-auto px-4 py-20">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent mb-6">
-            Organize Your Life with Taskify
+            Organize Your Life with Taskflow
           </h1>
           <p className="text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
             The beautiful, intuitive task manager that helps you stay productive and organized. 
@@ -95,7 +95,7 @@ const Index = () => {
         <div className="container mx-auto px-4 py-8">
           <div className="flex items-center justify-center space-x-2 text-muted-foreground">
             <CheckCircle2 className="h-5 w-5" />
-            <span>© 2024 Taskify. Built with ❤️ for productivity.</span>
+            <span>© 2024 Taskflow. Built with ❤️ for productivity.</span>
           </div>
         </div>
       </footer>

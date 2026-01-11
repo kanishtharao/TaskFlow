@@ -44,7 +44,7 @@ const Dashboard = () => {
             <div className="flex items-center space-x-3">
               <CheckCircle2 className="h-8 w-8 text-primary" />
               <div>
-                <h1 className="text-2xl font-bold text-primary">Taskify</h1>
+                <h1 className="text-2xl font-bold text-primary">Taskflow</h1>
                 <p className="text-sm text-muted-foreground">Welcome back, {user?.name}!</p>
               </div>
             </div>
